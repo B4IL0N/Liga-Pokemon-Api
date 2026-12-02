@@ -1,6 +1,5 @@
 package es.daw.ligapokemonapi.entity;
 
-import es.daw.ligapokemonapi.entity.Entrenador;
 import jakarta.persistence.*;
 import lombok.*;
 

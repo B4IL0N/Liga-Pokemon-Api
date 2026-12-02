@@ -1,4 +1,4 @@
-package es.daw.ligapokemonapi.services;
+package es.daw.ligapokemonapi.service;
 
 import es.daw.ligapokemonapi.entity.Entrenador;
 import es.daw.ligapokemonapi.repository.EntrenadorRepository;
