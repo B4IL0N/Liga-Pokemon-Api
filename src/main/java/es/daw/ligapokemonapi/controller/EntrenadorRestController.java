@@ -19,6 +19,6 @@ public class EntrenadorRestController {
 
     @GetMapping
     public ResponseEntity<List<Entrenador>> listar() {     // ← devolvemos la entidad
-        return ResponseEntity.ok(entrenadorService.listar());
+        return ResponseEntity.ok(entrenadorService.listAll());
     }
 }
