@@ -17,4 +17,9 @@ public class EntrenadorService {
         return entrenadorRepository.findAll();
 
     }
+
+    public Entrenador findById(Long id) {
+        return entrenadorRepository.findById(id).orElse(null);
+    }
+    public
 }
